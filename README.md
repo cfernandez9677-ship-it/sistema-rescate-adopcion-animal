@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Reportar | Rescate Animal</title>
+  <title>Rescates | Rescate Animal</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
@@ -19,8 +19,8 @@
     <div class="collapse navbar-collapse" id="menu">
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link" href="dashboard.html">Inicio</a></li>
-        <li class="nav-item"><a class="nav-link active" href="reportar.html">Reportar</a></li>
-        <li class="nav-item"><a class="nav-link" href="rescates.html">Rescates</a></li>
+        <li class="nav-item"><a class="nav-link" href="reportar.html">Reportar</a></li>
+        <li class="nav-item"><a class="nav-link active" href="rescates.html">Rescates</a></li>
       </ul>
     </div>
   </div>
@@ -28,49 +28,49 @@
 
 <main class="container py-4">
   <section class="hero p-4 rounded-4 mb-4">
-    <h1>Reportar un animal</h1>
-    <p>Ayúdanos a brindar atención y protección a los animales que lo necesitan.</p>
+    <h1>Registro de rescates</h1>
+    <p>Conoce los animales que forman parte de nuestro programa de protección.</p>
+    <a href="reportar.html" class="btn btn-success">Registrar nuevo rescate</a>
   </section>
 
-  <div class="form-container">
-    <h2 class="mb-4">Formulario de reporte</h2>
+  <h2 class="mb-3">Animales registrados</h2>
 
-    <form id="formReporte">
-      <div class="mb-3">
-        <label for="nombre" class="form-label">Nombre de quien reporta</label>
-        <input type="text" class="form-control" id="nombre" required>
-      </div>
+  <div class="row g-4">
+    <div class="col-12 col-sm-6 col-lg-4">
+      <article class="animal-card">
+        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600" alt="Perro rescatado">
+        <div class="p-3">
+          <h3>Max</h3>
+          <p>Tipo: Perro</p>
+          <p>Estado: En recuperación</p>
+          <span class="badge bg-warning text-dark">En atención</span>
+        </div>
+      </article>
+    </div>
 
-      <div class="mb-3">
-        <label for="animal" class="form-label">Tipo de animal</label>
-        <select class="form-select" id="animal" required>
-          <option value="">Seleccione</option>
-          <option>Perro</option>
-          <option>Gato</option>
-          <option>Otro</option>
-        </select>
-      </div>
+    <div class="col-12 col-sm-6 col-lg-4">
+      <article class="animal-card">
+        <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600" alt="Gato rescatado">
+        <div class="p-3">
+          <h3>Luna</h3>
+          <p>Tipo: Gato</p>
+          <p>Estado: Disponible</p>
+          <span class="badge bg-success">En adopción</span>
+        </div>
+      </article>
+    </div>
 
-      <div class="mb-3">
-        <label for="ubicacion" class="form-label">Ubicación del animal</label>
-        <input type="text" class="form-control" id="ubicacion" required>
-      </div>
-
-      <div class="mb-3">
-        <label for="fecha" class="form-label">Fecha del reporte</label>
-        <input type="date" class="form-control" id="fecha" required>
-      </div>
-
-      <div class="mb-3">
-        <label for="descripcion" class="form-label">Descripción del caso</label>
-        <textarea class="form-control" id="descripcion" rows="4" required></textarea>
-      </div>
-
-      <button type="submit" class="btn btn-success w-100">
-        Enviar reporte
-      </button>
-      <p id="mensaje" class="mt-3" role="status"></p>
-    </form>
+    <div class="col-12 col-sm-6 col-lg-4">
+      <article class="animal-card">
+        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600" alt="Perro rescatado">
+        <div class="p-3">
+          <h3>Rocky</h3>
+          <p>Tipo: Perro</p>
+          <p>Estado: Adoptado</p>
+          <span class="badge bg-primary">Adoptado</span>
+        </div>
+      </article>
+    </div>
   </div>
 </main>
 
@@ -79,6 +79,5 @@
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="js/app.js"></script>
 </body>
 </html>
