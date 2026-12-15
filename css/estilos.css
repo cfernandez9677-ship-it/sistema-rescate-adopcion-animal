@@ -185,3 +185,24 @@ footer {
     font-size: 13px;
   }
 }
+/* DISTRIBUCIÓN CON CSS GRID */
+.grid-ui {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px 0;
+}
+
+/* Adaptación para tablets */
+@media screen and (max-width: 991px) {
+    .grid-ui {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Adaptación para celulares */
+@media screen and (max-width: 576px) {
+    .grid-ui {
+        grid-template-columns: 1fr;
+    }
+}
